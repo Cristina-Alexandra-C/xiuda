@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="xiuda.png">
+    <title>??? 未解锁 | XIUDA.EXE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&family=Noto+Serif+SC:wght@400;700;900&family=Zen+Antique+Soft&family=BIZ+UDMincho&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="marquee-container">
+        <div class="marquee-content">
+            ✦ ??? 未解锁 ✦ 角色未知 ✦ 技能加载中... ✦ ??? 未解锁 ✦ 角色未知 ✦ 技能加载中... ✦
+        </div>
+    </div>
+    <div class="marquee-container-reverse">
+        <div class="marquee-content-reverse">
+            ◈ 未知 ◈ 未解锁 ◈ 即将揭晓 ◈ ??? ◈ 未知 ◈ 未解锁 ◈ 即将揭晓 ◈ ??? ◈
+        </div>
+    </div>
+
+     <nav class="max-nav">
+    <a href="index.html" class="logo">
+        XIUDA.EXE
+        <span class="kanji-sub">秀 达 ~ 形 变 师</span>
+    </a>
+
+    
+    <div class="nav-links">
+        <a href="about.html"   data-kanji="关于">ABOUT</a>
+        <a href="about.html"   data-kanji="名册">ROSTER</a>
+        <a href="work.html"    data-kanji="作品">WORK</a>
+        <a href="contact.html" data-kanji="联系">CONTACT</a>
+    </div>
+
+   
+    <button class="hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</nav>
+<div class="nav-overlay" id="nav-overlay"></div>
+
+
+<div class="mobile-nav-drawer" id="mobile-drawer" role="dialog" aria-label="Navigation menu">
+    <span class="mobile-nav-close-label">MENU ｜ 导航</span>
+    <a href="about.html"   data-kanji="关于">ABOUT</a>
+    <a href="about.html"   data-kanji="名册">ROSTER</a>
+    <a href="work.html"    data-kanji="作品">WORK</a>
+    <a href="contact.html" data-kanji="联系">CONTACT</a>
+    <div class="drawer-kanji-bg">秀<br>达</div>
+    <div class="drawer-seal">導</div>
+</div>
+
+    <div class="scrapbook-wrapper" style="min-height: 88vh; align-items: center; justify-content: center;">
+        <div class="hero-left-stripe"></div>
+        <div class="hero-right-stripe"></div>
+
+        <div class="question-marks">？？？</div>
+
+        <div class="vertical-text-strip left">未知技能即将解锁</div>
+        <div class="vertical-text-strip right">连她自己也不知道</div>
+
+        <div class="hongbao-corner" style="top: 40px; left: 40px;"></div>
+        <div class="hongbao-corner" style="top: 40px; right: 40px;"></div>
+        <div class="hongbao-corner" style="bottom: 40px; left: 40px;"></div>
+        <div class="hongbao-corner" style="bottom: 40px; right: 40px;"></div>
+
+        <div class="kanji-stamp" style="top:10%; left:6%;  transform:rotate(-9deg);">未</div>
+        <div class="kanji-stamp" style="bottom:15%; right:5%; transform:rotate(7deg);">知</div>
+        <div class="seal-stamp"  style="top:20%; right:8%; transform:rotate(-15deg);">？</div>
+
+        <div class="box-style" style="max-width: 600px; width: 100%; text-align: center; position: relative; z-index: 10; transform: rotate(-1deg);">
+            <span class="arcade-badge">▶ 槽位锁定 ｜ LOCKED</span>
+
+            <span class="lock-icon">🔒</span>
+
+            <div class="static-bar"></div>
+
+            <h2 class="glitch-text" data-text="???"
+                style="font-family:'Zen Antique Soft',serif; font-size: clamp(3rem,8vw,5rem);
+                       text-shadow: 4px 4px 0px var(--red); letter-spacing: 0.2em;
+                       margin-bottom: 16px; display:inline-block;">
+                ???
+            </h2>
+
+            <div class="static-bar"></div>
+
+            <div class="bio-label" style="margin: 16px 0;">即将揭晓 ｜ COMING SOON</div>
+
+          <p style="font-size:1.05rem; line-height:1.8; color:var(--cream); letter-spacing:0.05em; margin: 16px 0; font-family:'BIZ UDMincho',serif;">
+    没有人知道她下一个会解锁什么技能。<br>
+    No one knows what skill she will unlock next.<br><br>
+    连她自己也不知道。<br>
+    Not even she knows.
+</p>
+
+<p style="font-size:0.85rem; color:rgba(212,160,23,0.6); letter-spacing:0.15em; font-family:'Noto Serif SC',serif; margin-bottom: 24px;">
+    彼女が次に何を解放するか、誰も知らない。<br>
+    彼女自身でさえも。
+</p>
+
+            <div class="possible-unlocks">
+                <div class="possible-unlocks-label">可能解锁的技能 ｜ POSSIBLE UNLOCKS</div>
+                <div class="possible-unlocks-list">
+                    音乐 MUSIC ｜ 摄影 PHOTOGRAPHY<br>
+                    表演 ACTING ｜ 烹饪 COOKING<br>
+                    <span class="mystery">... 或某种前所未见的东西</span>
+                </div>
+            </div>
+
+            <a href="about.html" class="btn-brutal" style="margin-top: 4px;">
+                ◀ 返回名册 ｜ BACK TO ROSTER
+            </a>
+        </div>
+
+        <div class="floating-junk black" style="top: 22%; right: 5%; transform: rotate(4deg);">技能：未知 ｜ UNKNOWN</div>
+        <div class="floating-junk red"   style="bottom: 20%; left: 4%; transform: rotate(-5deg);">加载中... ｜ LOADING</div>
+    </div>
+
+    <footer>
+        <span class="footer-kanji">秀 达 艺 术 龍</span>
+        <p>XIUDA.EXE © 2026 ｜ 秀达 ｜ ALL RIGHTS RESERVED</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.floating-junk').forEach(el => {
+            let dragging = false, ox, oy;
+            el.addEventListener('mousedown', e => {
+                dragging = true;
+                ox = e.clientX - el.getBoundingClientRect().left;
+                oy = e.clientY - el.getBoundingClientRect().top;
+                el.style.position = 'fixed';
+                el.style.zIndex = 9999;
+            });
+            document.addEventListener('mousemove', e => {
+                if (!dragging) return;
+                el.style.left = (e.clientX - ox) + 'px';
+                el.style.top  = (e.clientY - oy) + 'px';
+            });
+            document.addEventListener('mouseup', () => {
+                if (dragging) {
+                    dragging = false;
+                    el.style.transform = `rotate(${Math.floor(Math.random() * 30 - 15)}deg)`;
+                }
+            });
+        });
+    </script>
+<script>
+    
+    (function () {
+        const btn     = document.getElementById('hamburger-btn');
+        const drawer  = document.getElementById('mobile-drawer');
+        const overlay = document.getElementById('nav-overlay');
+
+        function openMenu() {
+            drawer.classList.add('open');
+            overlay.classList.add('open');
+            btn.classList.add('open');
+            btn.setAttribute('aria-expanded', 'true');
+            document.body.style.overflow = 'hidden'; // prevent background scroll
+        }
+
+        function closeMenu() {
+            drawer.classList.remove('open');
+            overlay.classList.remove('open');
+            btn.classList.remove('open');
+            btn.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        }
+
+        btn.addEventListener('click', () => {
+            drawer.classList.contains('open') ? closeMenu() : openMenu();
+        });
+
+        overlay.addEventListener('click', closeMenu);
+
+        // Close on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeMenu();
+        });
+
+        // Close when a nav link is tapped
+        drawer.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+    })();
+   
+</script>
+</body>
+</html>

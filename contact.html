@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="xiuda.png">
+    <title>联系 | XIUDA.EXE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&family=Noto+Serif+SC:wght@400;700;900&family=Zen+Antique+Soft&family=BIZ+UDMincho&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="marquee-container">
+        <div class="marquee-content">
+            ✦ 传输安全 ✦ 通信中 ✦ 等待信号 ✦ 接收待机 ✦ 传输安全 ✦ 通信中 ✦ 等待信号 ✦ 接收待机 ✦
+        </div>
+    </div>
+    <div class="marquee-container-reverse">
+        <div class="marquee-content-reverse">
+            ◈ 视频剪辑 ◈ 剧本创作 ◈ 网页设计 ◈ 粘土动画 ◈ 欢迎合作 ◈ 视频剪辑 ◈ 剧本创作 ◈
+        </div>
+    </div>
+
+     <nav class="max-nav">
+    <a href="index.html" class="logo">
+        XIUDA.EXE
+        <span class="kanji-sub">秀 达 ~ 形 变 师</span>
+    </a>
+
+    
+    <div class="nav-links">
+        <a href="about.html"   data-kanji="关于">ABOUT</a>
+        <a href="about.html"   data-kanji="名册">ROSTER</a>
+        <a href="work.html"    data-kanji="作品">WORK</a>
+        <a href="contact.html" data-kanji="联系">CONTACT</a>
+    </div>
+
+   
+    <button class="hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</nav>
+<div class="nav-overlay" id="nav-overlay"></div>
+
+
+<div class="mobile-nav-drawer" id="mobile-drawer" role="dialog" aria-label="Navigation menu">
+    <span class="mobile-nav-close-label">MENU ｜ 导航</span>
+    <a href="about.html"   data-kanji="关于">ABOUT</a>
+    <a href="about.html"   data-kanji="名册">ROSTER</a>
+    <a href="work.html"    data-kanji="作品">WORK</a>
+    <a href="contact.html" data-kanji="联系">CONTACT</a>
+    <div class="drawer-kanji-bg">秀<br>达</div>
+    <div class="drawer-seal">導</div>
+</div>
+
+    <div class="scrapbook-wrapper" style="min-height: 85vh; align-items: flex-start; padding-top: 80px;">
+        <div class="hero-left-stripe"></div>
+        <div class="hero-right-stripe"></div>
+        <div class="giant-bg-text">通信</div>
+
+        <div class="vertical-text-strip left">联系我来合作下一个项目</div>
+        <div class="vertical-text-strip right">信号开放欢迎传输</div>
+
+        <div class="hongbao-corner" style="top: 40px; left: 40px;"></div>
+        <div class="hongbao-corner" style="top: 40px; right: 40px;"></div>
+        <div class="hongbao-corner" style="bottom: 40px; left: 40px;"></div>
+        <div class="hongbao-corner" style="bottom: 40px; right: 40px;"></div>
+
+        <div class="kanji-stamp" style="top:12%; left:6%;  transform:rotate(-7deg);">联</div>
+        <div class="kanji-stamp" style="bottom:15%; right:6%; transform:rotate(9deg);">络</div>
+        <div class="seal-stamp"  style="top:20%; right:8%; transform: rotate(-18deg);">信</div>
+
+        <div class="contact-box box-style" style="transform: rotate(-1deg); max-width: 680px; width: 100%; position: relative; z-index: 10; margin: 0 auto;">
+            <span class="arcade-badge">▶ 收件箱 ｜ INBOX</span>
+
+            <div class="transmission-badge">▷ 信号开放 ｜ SIGNAL OPEN</div>
+
+            <h2 class="contact-title">
+                一起<br><span>合作。</span>
+            </h2>
+            <span class="contact-kanji-line">联 络 ~ 协作共创</span>
+
+            <p class="contact-body">
+                Need a video editor? A scriptwriter? Someone to build a weird website or make clay animations?<br>
+                我一直在找下一个疯狂的项目。I'm always looking for the next crazy project.<br>
+                <span class="zh">视频剪辑 Video Editing · 剧本 Scripts · 网页 Web · 粘土动画 Claymation ~ 寻找下一个混沌项目。Seeking the next chaotic project </span>
+            </p>
+
+            <form
+                id="contact-form"
+                class="contact-form"
+                action="https://formspree.io/f/mjgzpaej"
+                method="POST"
+            >
+                <div class="form-field">
+                    <label class="form-label" for="name">你的名字 ｜ YOUR NAME</label>
+                    <input class="form-input" type="text" id="name" name="name"
+                           placeholder="你是谁？" required>
+                </div>
+
+                <div class="form-field">
+                    <label class="form-label" for="email">邮箱 ｜ EMAIL</label>
+                    <input class="form-input" type="email" id="email" name="email"
+                           placeholder="好让我回复你" required>
+                </div>
+
+                <div class="form-field">
+                    <label class="form-label" for="subject">主题 ｜ SUBJECT</label>
+                    <input class="form-input" type="text" id="subject" name="subject"
+                           placeholder="这次的任务是什么？">
+                </div>
+
+                <div class="form-field">
+                    <label class="form-label" for="message">留言 ｜ MESSAGE</label>
+                    <textarea class="form-textarea" id="message" name="message"
+                              placeholder="告诉我你心里那个疯狂的想法..." required></textarea>
+                </div>
+
+                <div class="form-error" id="form-error">
+                    ⚠ 传输失败 ~ 请重试或直接发邮件联系。
+                </div>
+
+                <button type="submit" class="btn-submit" id="submit-btn">
+                    发送消息 ✉️ ｜ TRANSMIT
+                </button>
+            </form>
+
+            <div id="thank-you">
+                <span class="ty-kanji">谢谢你</span>
+                <div class="ty-title">信号已接收。</div>
+                <p class="ty-sub">
+                    我很快会联系你的 ~ I'll reach out soon.<br>
+                    <span class="logged">信号已记录 ✦ 待机中</span>
+                </p>
+                <div class="ty-stamp">收</div>
+            </div>
+
+            <div class="floating-junk black" style="bottom: -18px; right: -18px; transform: rotate(6deg);">等待信号... ✦</div>
+        </div>
+
+        <div class="floating-junk red"  style="top: 20%; left: 4%; transform: rotate(-4deg);">欢迎混沌 ✦ 开放合作</div>
+        <div class="floating-junk gold" style="bottom: 12%; right: 4%; transform: rotate(5deg);">连接：在线</div>
+    </div>
+
+    <section style="background: var(--black); border-top: 2px solid rgba(212,160,23,0.2); padding: 40px 5vw; text-align:center;">
+        <p class="find-me-label">也可以在这里找到我 ｜ OR FIND ME HERE</p>
+        <div class="contact-links">
+            <a href="https://www.instagram.com/cristina_ac.02/" target="_blank" class="contact-link-chip">INSTAGRAM ◈</a>
+        </div>
+    </section>
+
+    <footer>
+        <span class="footer-kanji">秀 达 艺 术 龍</span>
+        <p>XIUDA.EXE © 2026 ｜ 秀达 ｜ ALL RIGHTS RESERVED</p>
+    </footer>
+
+    <audio id="bgm" src="Rick Astley - Never Gonna Give You Up.mp3" loop preload="auto"></audio>
+
+    <div class="floating-player" id="bgm-player">
+        <div class="bgm-label">♪ BGM <span id="bgm-time">0:00</span></div>
+        <div class="bgm-controls">
+            <button class="bgm-btn" id="bgm-toggle">🔇</button>
+            <div class="bgm-track-info">
+                <div class="bgm-track-name">Rick Astley - Never Gonna Give You Up</div>
+                <div class="bgm-status" id="bgm-status">点击播放 ｜ CLICK TO PLAY</div>
+            </div>
+        </div>
+        <div class="bgm-volume">
+            <span class="bgm-volume-icon">🔈</span>
+            <input class="bgm-vol-slider" type="range" id="bgm-vol" min="0" max="1" step="0.05" value="0.5">
+            <span class="bgm-volume-icon">🔊</span>
+        </div>
+    </div>
+
+    <script>
+        // Form submission
+        const form      = document.getElementById('contact-form');
+        const thankYou  = document.getElementById('thank-you');
+        const submitBtn = document.getElementById('submit-btn');
+        const formError = document.getElementById('form-error');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            submitBtn.disabled = true;
+            submitBtn.textContent = '发送中... ✦ SENDING';
+            formError.style.display = 'none';
+
+            try {
+                const res = await fetch(form.action, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: { 'Accept': 'application/json' }
+                });
+
+                if (res.ok) {
+                    form.style.display = 'none';
+                    thankYou.style.display = 'block';
+                } else {
+                    throw new Error('server error');
+                }
+            } catch {
+                formError.style.display = 'block';
+                submitBtn.disabled = false;
+                submitBtn.textContent = '发送消息 ✉️ ｜ TRANSMIT';
+            }
+        });
+
+        // Draggable stickers
+        document.querySelectorAll('.floating-junk').forEach(el => {
+            let dragging = false, ox, oy;
+            el.addEventListener('mousedown', e => {
+                dragging = true;
+                ox = e.clientX - el.getBoundingClientRect().left;
+                oy = e.clientY - el.getBoundingClientRect().top;
+                el.style.position = 'fixed';
+                el.style.zIndex = 9999;
+            });
+            document.addEventListener('mousemove', e => {
+                if (!dragging) return;
+                el.style.left = (e.clientX - ox) + 'px';
+                el.style.top  = (e.clientY - oy) + 'px';
+            });
+            document.addEventListener('mouseup', () => {
+                if (dragging) {
+                    dragging = false;
+                    el.style.transform = `rotate(${Math.floor(Math.random() * 30 - 15)}deg)`;
+                }
+            });
+        });
+
+        // BGM player
+        (function () {
+            const audio  = document.getElementById('bgm');
+            const btn    = document.getElementById('bgm-toggle');
+            const status = document.getElementById('bgm-status');
+            const vol    = document.getElementById('bgm-vol');
+            const timer  = document.getElementById('bgm-time');
+
+            audio.volume = 0;
+            audio.muted  = true;
+            audio.play().catch(() => {});
+
+            let unmuted = false;
+
+            btn.addEventListener('click', () => {
+                if (!unmuted) {
+                    audio.muted  = false;
+                    audio.volume = parseFloat(vol.value);
+                    audio.play();
+                    unmuted = true;
+                    btn.textContent    = '🔊';
+                    status.textContent = '播放中 ｜ PLAYING';
+                } else if (!audio.paused) {
+                    audio.pause();
+                    btn.textContent    = '▶';
+                    status.textContent = '已暂停 ｜ PAUSED';
+                } else {
+                    audio.play();
+                    btn.textContent    = '🔊';
+                    status.textContent = '播放中 ｜ PLAYING';
+                }
+            });
+
+            vol.addEventListener('input', () => {
+                audio.volume = parseFloat(vol.value);
+                if (audio.muted && audio.volume > 0) {
+                    audio.muted = false;
+                    unmuted = true;
+                    btn.textContent    = '🔊';
+                    status.textContent = '播放中 ｜ PLAYING';
+                }
+            });
+
+            audio.addEventListener('timeupdate', () => {
+                const s = Math.floor(audio.currentTime);
+                timer.textContent = Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+            });
+        })();
+    </script>
+    <script>
+    
+    (function () {
+        const btn     = document.getElementById('hamburger-btn');
+        const drawer  = document.getElementById('mobile-drawer');
+        const overlay = document.getElementById('nav-overlay');
+
+        function openMenu() {
+            drawer.classList.add('open');
+            overlay.classList.add('open');
+            btn.classList.add('open');
+            btn.setAttribute('aria-expanded', 'true');
+            document.body.style.overflow = 'hidden'; // prevent background scroll
+        }
+
+        function closeMenu() {
+            drawer.classList.remove('open');
+            overlay.classList.remove('open');
+            btn.classList.remove('open');
+            btn.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        }
+
+        btn.addEventListener('click', () => {
+            drawer.classList.contains('open') ? closeMenu() : openMenu();
+        });
+
+        overlay.addEventListener('click', closeMenu);
+
+        // Close on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeMenu();
+        });
+
+        // Close when a nav link is tapped
+        drawer.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+    })();
+   
+</script>
+</body>
+</html>

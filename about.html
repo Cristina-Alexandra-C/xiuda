@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="xiuda.png">
+    <title>名册 | XIUDA.EXE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&family=Noto+Serif+SC:wght@400;700;900&family=Zen+Antique+Soft&family=BIZ+UDMincho&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="marquee-container">
+        <div class="marquee-content">
+            ✦ 秀达 传说降临 ✦ 角色选择 ✦ 名册 ✦ 秀达 传说降临 ✦ 角色选择 ✦ 名册 ✦
+        </div>
+    </div>
+    <div class="marquee-container-reverse">
+        <div class="marquee-content-reverse">
+            ◈ 形变师 ◈ 跨媒介创作者 ◈ 多媒体艺术家 ◈ 形变师 ◈ 跨媒介创作者 ◈ 多媒体艺术家 ◈
+        </div>
+    </div>
+
+  <nav class="max-nav">
+    <a href="index.html" class="logo">
+        XIUDA.EXE
+        <span class="kanji-sub">秀 达 ~ 形 变 师</span>
+    </a>
+
+    
+    <div class="nav-links">
+        <a href="about.html"   data-kanji="关于">ABOUT</a>
+        <a href="about.html"   data-kanji="名册">ROSTER</a>
+        <a href="work.html"    data-kanji="作品">WORK</a>
+        <a href="contact.html" data-kanji="联系">CONTACT</a>
+    </div>
+
+   
+    <button class="hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</nav>
+<div class="nav-overlay" id="nav-overlay"></div>
+
+
+<div class="mobile-nav-drawer" id="mobile-drawer" role="dialog" aria-label="Navigation menu">
+    <span class="mobile-nav-close-label">MENU ｜ 导航</span>
+    <a href="about.html"   data-kanji="关于">ABOUT</a>
+    <a href="about.html"   data-kanji="名册">ROSTER</a>
+    <a href="work.html"    data-kanji="作品">WORK</a>
+    <a href="contact.html" data-kanji="联系">CONTACT</a>
+    <div class="drawer-kanji-bg">秀<br>达</div>
+    <div class="drawer-seal">導</div>
+</div>
+
+    <div class="scrapbook-wrapper page-col">
+        <div class="hero-left-stripe"></div>
+        <div class="hero-right-stripe"></div>
+        <div class="giant-bg-text">秀达</div>
+
+        <!-- Vertical text strips -->
+        <div class="vertical-text-strip left">创作者简介与角色选择</div>
+        <div class="vertical-text-strip right">多媒体艺术家秀达档案</div>
+
+        <!-- Hongbao diamond motifs -->
+        <div class="hongbao-corner" style="top: 40px; left: 40px;"></div>
+        <div class="hongbao-corner" style="top: 40px; right: 40px;"></div>
+        <div class="hongbao-corner" style="bottom: 40px; left: 40px;"></div>
+        <div class="hongbao-corner" style="bottom: 40px; right: 40px;"></div>
+
+        <div class="kanji-stamp" style="top:10%; left:5%;  transform:rotate(-6deg);">谁</div>
+        <div class="kanji-stamp" style="bottom:15%; right:5%; transform:rotate(8deg);">人</div>
+        <div class="seal-stamp"  style="top:18%; right:8%;">我</div>
+
+        <!-- BIO PANEL -->
+        <div class="box-style" style="max-width: 860px; width: 100%; position: relative; z-index: 10; transform: rotate(-0.5deg);">
+            <span class="arcade-badge">▶ 档案解锁</span>
+            <div class="character-number">01</div>
+
+            <h2 class="char-name">
+                XIUDA <span class="zh">秀达</span>
+            </h2>
+            <div class="bio-label">数字媒体学生 ｜ 多媒体艺术家</div>
+
+            <p class="about-bio">
+                我是一名数字媒体学生，也是一个跨媒介的创作者。I am a digital media student and a cross-media creator.<br>
+                我不相信只选一种媒介——我学习任何能让故事活起来的工具。I don't believe in choosing just one medium,I learn whatever tools are needed to bring a story to life.<br>
+                <span class="zh">一つのメディアに縛られない。物語を生かすツールを選ぶ。Not bound by a single medium. I choose the tools that bring the story to life.</span>
+            </p>
+
+            <div class="stat-row">
+                <span class="stat-chip">视频剪辑</span>
+                <span class="stat-chip">粘土动画</span>
+                <span class="stat-chip">叙事设计</span>
+                <span class="stat-chip">网页 / UI</span>
+                <span class="stat-chip">插画</span>
+            </div>
+        </div>
+
+        <!-- ROSTER SELECT -->
+        <div class="select-screen-wrapper" style="max-width: 860px; width: 100%; position: relative; z-index: 10; margin-top: 50px;">
+            <div class="select-title">▶ 选择你的角色 ◀ CHOOSE YOUR FIGHTER</div>
+            <div class="roster-grid">
+
+                <a href="survivor.html" class="fighter-card">
+                    <img src="catto dbd.png" class="fighter-img" alt="The Survivor"
+                         onerror="this.style.background='#1a0505'; this.style.minHeight='180px'; this.style.display='block'">
+                    <div class="fighter-name">
+                        THE SURVIVOR<br>
+                        <small>生存者 ~ 角色 01</small>
+                    </div>
+                </a>
+
+                <a href="builder.html" class="fighter-card">
+                    <img src="sunny and luna.png" class="fighter-img" alt="The Builder"
+                         onerror="this.style.background='#07141a'; this.style.minHeight='180px'; this.style.display='block'">
+                    <div class="fighter-name">
+                        THE BUILDER<br>
+                        <small>建设者 ~ 角色 02</small>
+                    </div>
+                </a>
+
+                <a href="scribe.html" class="fighter-card">
+                    <img src="stella.jpeg" class="fighter-img" alt="The Scribe"
+                         onerror="this.style.background='#0d100a'; this.style.minHeight='180px'; this.style.display='block'">
+                    <div class="fighter-name">
+                        THE SCRIBE<br>
+                        <small>书记者 ~ 角色 03</small>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+
+        <div class="floating-junk red" style="bottom: 12%; left: 5%; transform: rotate(-5deg);">无规则 ｜ NO RULES</div>
+    </div>
+
+    <footer>
+        <span class="footer-kanji">秀 达 艺 术 龍</span>
+        <p>XIUDA.EXE © 2026 ｜ 秀达 ｜ ALL RIGHTS RESERVED</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.floating-junk').forEach(el => {
+            let dragging = false, ox, oy;
+            el.addEventListener('mousedown', e => {
+                dragging = true;
+                ox = e.clientX - el.getBoundingClientRect().left;
+                oy = e.clientY - el.getBoundingClientRect().top;
+                el.style.position = 'fixed';
+                el.style.zIndex = 9999;
+            });
+            document.addEventListener('mousemove', e => {
+                if (!dragging) return;
+                el.style.left = (e.clientX - ox) + 'px';
+                el.style.top  = (e.clientY - oy) + 'px';
+            });
+            document.addEventListener('mouseup', () => {
+                if (dragging) {
+                    dragging = false;
+                    el.style.transform = `rotate(${Math.floor(Math.random() * 30 - 15)}deg)`;
+                }
+            });
+        });
+    </script>
+    <script>
+    
+    (function () {
+        const btn     = document.getElementById('hamburger-btn');
+        const drawer  = document.getElementById('mobile-drawer');
+        const overlay = document.getElementById('nav-overlay');
+
+        function openMenu() {
+            drawer.classList.add('open');
+            overlay.classList.add('open');
+            btn.classList.add('open');
+            btn.setAttribute('aria-expanded', 'true');
+            document.body.style.overflow = 'hidden'; // prevent background scroll
+        }
+
+        function closeMenu() {
+            drawer.classList.remove('open');
+            overlay.classList.remove('open');
+            btn.classList.remove('open');
+            btn.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        }
+
+        btn.addEventListener('click', () => {
+            drawer.classList.contains('open') ? closeMenu() : openMenu();
+        });
+
+        overlay.addEventListener('click', closeMenu);
+
+        // Close on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeMenu();
+        });
+
+        // Close when a nav link is tapped
+        drawer.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+    })();
+   
+</script>
+</body>
+</html>
